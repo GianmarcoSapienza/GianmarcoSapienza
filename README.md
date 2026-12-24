@@ -9,11 +9,10 @@ Here you'll find my projects: each one is a step in learning by building.
 If you have suggestions or ideas for improvement, I'd love to hear them,
 so feel free to reach out at gianmarco.sapienza@gmail.com. All feedback is welcome! :-)
 
-## Currently working on
-- **[pdf-anonymizer](https://github.com/TUO-USERNAME/pdf-anonymizer)**: local, CPU-only
-  pipeline that detects and masks personal data in PDFs, combining rule-based
-  validators with a zero-shot NER model (GLiNER), so documents never leave your machine.
-
+- **[FAQ this!](https://github.com/GianmarcoSapienza/FAQ-this)**: local tool that groups
+  customer messages by topic, shows which questions have no FAQ yet and drafts the missing
+  ones with a local LLM. It finds 72 of 77 real topics on Banking77 (40 with a TF-IDF baseline).
+  
 ## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
@@ -32,6 +31,10 @@ so feel free to reach out at gianmarco.sapienza@gmail.com. All feedback is welco
 ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?logo=spacy&logoColor=white)
 ![GLiNER](https://img.shields.io/badge/GLiNER-555555)
 ![ONNX](https://img.shields.io/badge/ONNX-005CED?logo=onnx&logoColor=white)
+![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-555555)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
 
 **Privacy & Document Processing**
 
@@ -45,7 +48,9 @@ so feel free to reach out at gianmarco.sapienza@gmail.com. All feedback is welco
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?logo=claude&logoColor=white)
+
 
 ## Let's Connect!
 
