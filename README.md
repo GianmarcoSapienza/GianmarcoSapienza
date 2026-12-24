@@ -9,6 +9,10 @@ Here you'll find my projects: each one is a step in learning by building.
 If you have suggestions or ideas for improvement, I'd love to hear them,
 so feel free to reach out at gianmarco.sapienza@gmail.com. All feedback is welcome! :-)
 
+## Currently working on
+- **[pdf-anonymizer](https://github.com/GianmarcoSapienza/pdf-anonymizer)**: local, CPU-only
+  pipeline that detects and masks personal data in PDFs, combining rule-based
+  validators with a zero-shot NER model (GLiNER), so documents never leave your machine.
 - **[FAQ this!](https://github.com/GianmarcoSapienza/FAQ-this)**: local tool that groups
   customer messages by topic, shows which questions have no FAQ yet and drafts the missing
   ones with a local LLM. It finds 72 of 77 real topics on Banking77 (40 with a TF-IDF baseline).
