@@ -18,7 +18,7 @@ so feel free to reach out at gianmarco.sapienza@gmail.com. All feedback is welco
   ones with a local LLM. It finds 72 of 77 real topics on Banking77 (40 with a TF-IDF baseline).
 - **[Coffee Chat](https://github.com/GianmarcoSapienza/coffee-chat)** (closed experiment): can a
   small local LLM tell you which business emails matter? It sorted 20 of 20 invented emails
-  correctly, but only about half of the real ones, so I stopped and wrote down what went wrong.
+  correctly, but only about half of the real ones, so I wrote down what went wrong.
   
 ## Tech Stack
 
