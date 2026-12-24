@@ -3,7 +3,7 @@
 Based in Amsterdam
 
 Hi, I'm Gianmarco! I am a Language & AI Graduate from VU Amsterdam. My interests range from literature, philosophy and video games
-to topic classification and GenAI (yes, I'm a real nerd 🤓).
+to topic classification and GenAI.
 
 Here you'll find my projects: each one is a step in learning by building.
 If you have suggestions or ideas for improvement, I'd love to hear them,
