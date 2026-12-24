@@ -16,7 +16,7 @@ so feel free to reach out at gianmarco.sapienza@gmail.com. All feedback is welco
 - **[FAQ this!](https://github.com/GianmarcoSapienza/FAQ-this)**: local tool that groups
   customer messages by topic, shows which questions have no FAQ yet and drafts the missing
   ones with a local LLM. It finds 72 of 77 real topics on Banking77 (40 with a TF-IDF baseline).
-- **[Before Coffee](https://github.com/GianmarcoSapienza/coffee-chat)** (closed experiment): can a
+- **[Coffee Chat](https://github.com/GianmarcoSapienza/coffee-chat)** (closed experiment): can a
   small local LLM tell you which business emails matter? It sorted 20 of 20 invented emails
   correctly, but only about half of the real ones, so I stopped and wrote down what went wrong.
   
